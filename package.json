@@ -1,0 +1,9 @@
+{
+  "name": "hearmysite",
+  "version": "1.0.0",
+  "description": "Hear your website the way a blind visitor does, fix what is broken, and hear it again.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=20.12" }
+}
